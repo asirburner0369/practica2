@@ -1,0 +1,109 @@
+*{
+
+}
+
+body {
+    background-color: gainsboro;
+    color: black;
+}
+
+h1 {
+    background-color: #718db6;
+    width: 100%;
+    text-align: center;
+    border-bottom: black solid 4px;
+}
+
+img {
+    border: black solid 4px;
+    text-align: right;
+    margin-left: 59%;
+}
+
+ul {
+    text-align: center;
+}
+
+li {
+    display: inline;
+    border-left: red solid 4px;
+    box-shadow: 5px rgb(124, 124, 124);
+}
+
+p {
+    border: black dashed 5px;
+    margin: 2px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#header {
+  
+}
+
+#content{
+  
+}
+
+#text {
+  
+}
+
+#text p {
+    background-color: aqua;
+}
+
+#text p:first-child {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-image: url("../images/fondoParrafo.png");
+
+}
+
+#text p:last-child {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: aqua;
+}
+
+#menu {
+
+}
+
+#menu a{
+    text-decoration: none;
+    color: black;
+}
+
+
+#menu li{
+
+}
+
+#menu li a:hover{
+
+}
+
+#footer{
+    background-color: #4b1b50;
+    width: 100%;
+    text-align: center;
+    border-top: rgb(4, 29, 255) solid 4px;
+    color: white;
+}
+
+#footer a{
+
+}
+
+#footer a:hover{
+
+}
+#image {
+    
+}
+
+@media all and (max-width: 500px) {
+
+}
